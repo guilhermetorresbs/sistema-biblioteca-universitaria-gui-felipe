@@ -1,0 +1,13 @@
+{
+  "name": "biblioteca-universitaria",
+  "version": "1.0.0",
+  "description": "Módulo de empréstimos da biblioteca universitária (domínio, sem interface gráfica)",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
